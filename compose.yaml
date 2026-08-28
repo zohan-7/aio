@@ -1,0 +1,20 @@
+include:
+  - apps/aiomanager/compose.yaml
+  - apps/aiometadata/compose.yaml
+  - apps/aiostreams/compose.yaml
+  - apps/authelia/compose.yaml
+  - apps/beszel/compose.yaml
+  - apps/cloudflare-ddns/compose.yaml
+  - apps/comet/compose.yaml
+  - apps/dozzle/compose.yaml
+  - apps/jellyfin/compose.yaml
+  - apps/traefik/compose.yaml
+  - apps/uptime-kuma/compose.yaml
+  - apps/watchtower/compose.yaml
+
+
+
+networks:
+  default:
+    name: ${DOCKER_NETWORK:-aio_default}
+    external: ${DOCKER_NETWORK_EXTERNAL:-false}
